@@ -1,6 +1,6 @@
 <div align="center">
     <h2 align="center">Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets</h2>
-    <h3 align="center">Oral @ CVPR 2026</h3>
+    <h3 align="center">Oral and Award Candidate @ CVPR 2026</h3>
     <a href="https://yeshwanth95.github.io/">Yeshwanth Kumar Adimoolam<sup>1</sup></a>, <a href="https://poullis.org/">Charalambos Poullis<sup>2</sup></a>, <a href="https://melinos.github.io/">Melinos Averkiou<sup>3</sup></a><br>
     <sup>1</sup>Cyprus University of Technology, <sup>2</sup>Concordia University, <sup>3</sup>CYENS CoE, Cyprus
     <img src="./assets/dedup_cvpr2026_poster-poster_thumbnail.png" width=80% height=80%>
